@@ -1,0 +1,737 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MedPack Packaging Solutions | Pharmaceutical Leaflets</title>
+
+  <meta name="description" content="MedPack Packaging Solutions manufactures precise pharmaceutical leaflets, package inserts and folded print solutions.">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+  <!-- =================================================
+       PREMIUM INTRO COVER
+  ================================================== -->
+  <section class="book-intro" id="book-intro" aria-labelledby="intro-title">
+
+    <div class="book-scene">
+
+      <div class="book-shadow"></div>
+
+      <!-- PRESERVED FOR BOOK ANIMATION -->
+      <div class="book-pages"></div>
+
+      <article class="book-cover">
+
+        <!-- TWO-COLUMN FULL-SCREEN COVER -->
+        <div class="book-cover-layout">
+
+          <!-- LEFT: MEDPACK BRANDING -->
+          <div class="book-cover-content">
+
+            <img
+              src="{% static 'images/medpack-logo.png' %}"
+              alt="MedPack Packaging Solutions"
+              class="intro-logo"
+            >
+
+            <p class="intro-eyebrow">
+              PRECISION IN EVERY FOLD
+            </p>
+
+            <h2 id="intro-title">
+              Packaging Knowledge.
+              <em>Printed to Perfection.</em>
+            </h2>
+
+            <p class="intro-description">
+              Pharmaceutical leaflets, package inserts and
+              precision printing solutions — crafted with
+              quality, care and reliability.
+            </p>
+
+            <button
+              class="open-site-button"
+              id="open-site-button"
+              type="button"
+            >
+              Explore MedPack <span>→</span>
+            </button>
+
+            <p class="intro-trust-line">
+              QUALITY <span>·</span> PRECISION <span>·</span> TRUST
+            </p>
+
+          </div>
+
+          <!-- RIGHT: FULL-HEIGHT VERTICAL VIDEO -->
+          <div class="book-cover-video">
+
+            <video
+              class="intro-cover-video"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              aria-label="MedPack packaging and leaflet manufacturing video"
+            >
+              <source
+                src="{% static 'videos/medpack-cover-video.mp4' %}"
+                type="video/mp4"
+              >
+
+              Your browser does not support HTML video.
+            </video>
+
+            <!-- VIDEO CAPTION -->
+            <div class="intro-video-overlay">
+
+              <span>INSIDE MEDPACK</span>
+
+              <p>
+                Precision manufacturing. Exceptional printing.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- =================================================
+       HEADER
+  ================================================== -->
+  <header class="site-header">
+
+    <a href="#home" class="brand">
+
+      <img
+        src="{% static 'images/medpack-logo.png' %}"
+        alt="MedPack Packaging Solutions logo"
+        class="brand-logo"
+      >
+
+      <span>
+        MEDPACK
+        <small>PACKAGING SOLUTIONS</small>
+      </span>
+
+    </a>
+
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#quality">Quality</a>
+      <a class="header-cta" href="#contact">Request a Quote</a>
+    </nav>
+
+  </header>
+
+
+  <!-- =================================================
+       MAIN CONTENT
+  ================================================== -->
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+
+      <div class="hero-copy">
+
+        <p class="eyebrow">
+          PHARMACEUTICAL LEAFLET SPECIALISTS
+        </p>
+
+        <h1>
+          Clear information.<br>
+          <em>Precision</em> in every fold.
+        </h1>
+
+        <p class="hero-description">
+          MedPack Packaging Solutions produces dependable package inserts,
+          pharmaceutical leaflets and patient-information print materials
+          designed for clarity from first read to final fold.
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="button button-primary" href="#contact">
+            Request a Quote <span>→</span>
+          </a>
+
+          <a class="text-link" href="#solutions">
+            Explore our solutions <span>↓</span>
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- LEAFLET SHOWCASE -->
+      <div class="leaflet-stage" id="leaflet-stage">
+
+        <!-- CARD A -->
+        <button
+          class="showcase-card card-a"
+          type="button"
+          data-title="Patient Information Leaflets"
+          aria-label="Explore patient information leaflets"
+          aria-pressed="false"
+        >
+
+          <span class="leaflet-body">
+
+            <span class="leaflet-sheet leaflet-back"></span>
+            <span class="leaflet-sheet leaflet-middle"></span>
+
+            <span class="leaflet-sheet leaflet-front">
+
+              <span class="mini-logo">M</span>
+              <span class="leaflet-type">MEDPACK</span>
+
+              <strong>
+                PATIENT<br>
+                INFORMATION<br>
+                LEAFLET
+              </strong>
+
+              <span class="text-lines"></span>
+              <span class="red-rule"></span>
+
+            </span>
+
+          </span>
+
+        </button>
+
+
+        <!-- CARD B -->
+        <button
+          class="showcase-card card-b"
+          type="button"
+          data-title="Folded Package Inserts"
+          aria-label="Explore folded package inserts"
+          aria-pressed="false"
+        >
+
+          <span class="leaflet-body">
+
+            <span class="leaflet-sheet leaflet-back"></span>
+            <span class="leaflet-sheet leaflet-middle"></span>
+
+            <span class="leaflet-sheet leaflet-front">
+
+              <span class="mini-logo">M</span>
+              <span class="leaflet-type">MEDPACK</span>
+
+              <strong>
+                FOLDED<br>
+                PACKAGE<br>
+                INSERT
+              </strong>
+
+              <span class="text-lines"></span>
+              <span class="red-rule"></span>
+
+            </span>
+
+          </span>
+
+        </button>
+
+
+        <!-- CARD C -->
+        <button
+          class="showcase-card card-c"
+          type="button"
+          data-title="Product Instruction Sheets"
+          aria-label="Explore product instruction sheets"
+          aria-pressed="false"
+        >
+
+          <span class="leaflet-body">
+
+            <span class="leaflet-sheet leaflet-back"></span>
+            <span class="leaflet-sheet leaflet-middle"></span>
+
+            <span class="leaflet-sheet leaflet-front">
+
+              <span class="mini-logo">M</span>
+              <span class="leaflet-type">MEDPACK</span>
+
+              <strong>
+                PRODUCT<br>
+                INSTRUCTION<br>
+                SHEET
+              </strong>
+
+              <span class="text-lines"></span>
+              <span class="red-rule"></span>
+
+            </span>
+
+          </span>
+
+        </button>
+
+
+        <!-- SHOWCASE CAPTION -->
+        <div class="showcase-caption">
+
+          <span>EXPLORE OUR PRINT FORMATS</span>
+
+          <p
+            id="showcase-title"
+            aria-live="polite"
+          >
+            Move your cursor or select a leaflet
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CAPABILITY STRIP -->
+    <section class="capability-strip">
+
+      <span>PHARMACEUTICAL LEAFLETS</span>
+      <i></i>
+
+      <span>PACKAGE INSERTS</span>
+      <i></i>
+
+      <span>FOLDED INFORMATION SHEETS</span>
+      <i></i>
+
+      <span>PRECISION PRINT SOLUTIONS</span>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about section-wrap">
+
+      <div class="section-label">
+        <span>01</span>
+        <p>ABOUT MEDPACK</p>
+      </div>
+
+      <div class="about-content">
+
+        <h2>
+          Packaging information should be as dependable as the product inside.
+        </h2>
+
+        <div class="about-text">
+
+          <p>
+            We help healthcare and pharmaceutical brands present essential
+            information with accuracy, readability and attention to detail.
+          </p>
+
+          <p>
+            From compact folded inserts to detailed patient-information leaflets,
+            MedPack creates print materials suited to your product, pack format
+            and production requirements.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    
+<!-- SOLUTIONS SECTION -->
+<section id="solutions" class="solutions">
+  <div class="section-wrap">
+
+    <div class="section-label">
+      <span>02</span>
+      <p>WHAT WE PRODUCE</p>
+    </div>
+
+    <div class="section-heading">
+      <h2>Precision printing for pharmaceutical packaging.</h2>
+      <p>
+        Carefully produced print materials designed for clarity,
+        accuracy and professional presentation.
+      </p>
+    </div>
+
+    <div class="solution-grid">
+
+      <article class="solution-card">
+        <div class="solution-image">
+          <img src="{% static 'images/package-inserts.jpg' %}"
+               alt="Pharmaceutical package inserts">
+          <span class="solution-index">01</span>
+        </div>
+        <div class="solution-info">
+          <span class="solution-category">PRINT SOLUTIONS</span>
+          <h3>Package Inserts</h3>
+          <p>
+            Professional pharmaceutical inserts designed to fit
+            packaging requirements and communicate product details.
+          </p>
+        </div>
+      </article>
+
+      <article class="solution-card featured">
+        <div class="solution-image">
+          <img src="{% static 'images/patient-leaflets.jpg' %}"
+               alt="Patient information leaflets">
+          <span class="solution-index">02</span>
+        </div>
+        <div class="solution-info">
+          <span class="solution-category">INFORMATION LEAFLETS</span>
+          <h3>Patient Information Leaflets</h3>
+          <p>
+            Detailed and readable patient information leaflets
+            produced with attention to print quality and clarity.
+          </p>
+        </div>
+      </article>
+
+      <article class="solution-card">
+        <div class="solution-image">
+          <img src="{% static 'images/folded-leaflets.jpg' %}"
+               alt="Multi-fold pharmaceutical leaflets">
+          <span class="solution-index">03</span>
+        </div>
+        <div class="solution-info">
+          <span class="solution-category">FOLDING FORMATS</span>
+          <h3>Multi-fold Leaflets</h3>
+          <p>
+            Compact folded formats engineered for convenient
+            placement inside pharmaceutical packaging.
+          </p>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+        <div class="solution-grid">
+
+          <article class="solution-card">
+
+            <span class="card-number">01</span>
+
+            <h3>Package Inserts</h3>
+
+            <p>
+              Clear product information inserts created for pharmaceutical packaging.
+            </p>
+
+            <span class="card-arrow">↗</span>
+
+          </article>
+
+
+          <article class="solution-card featured">
+
+            <span class="card-number">02</span>
+
+            <h3>Patient Information Leaflets</h3>
+
+            <p>
+              Structured, readable leaflets that help communicate vital product details.
+            </p>
+
+            <span class="card-arrow">↗</span>
+
+          </article>
+
+
+          <article class="solution-card">
+
+            <span class="card-number">03</span>
+
+            <h3>Multi-fold Leaflets</h3>
+
+            <p>
+              Bi-fold, tri-fold and compact formats tailored to your packaging needs.
+            </p>
+
+            <span class="card-arrow">↗</span>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- QUALITY SECTION -->
+    <section id="quality" class="quality">
+
+      <div class="quality-panel">
+
+        <p class="eyebrow">THE MEDPACK APPROACH</p>
+
+        <h2>
+          Small details make a meaningful difference.
+        </h2>
+
+        <p>
+          Every leaflet is treated as an important part of the product experience:
+          accurate, legible and professionally finished.
+        </p>
+
+      </div>
+
+
+      <div class="quality-list">
+
+        <div>
+
+          <span>01</span>
+
+          <h3>Legibility First</h3>
+
+          <p>
+            Thoughtful print presentation for essential product information.
+          </p>
+
+        </div>
+
+
+        <div>
+
+          <span>02</span>
+
+          <h3>Flexible Formats</h3>
+
+          <p>
+            Leaflet sizes and fold styles that work with your packaging.
+          </p>
+
+        </div>
+
+
+        <div>
+
+          <span>03</span>
+
+          <h3>Reliable Coordination</h3>
+
+          <p>
+            Clear communication throughout your printing requirement.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROCESS SECTION -->
+    <section class="process section-wrap">
+
+      <div class="section-label">
+        <span>03</span>
+        <p>HOW WE WORK</p>
+      </div>
+
+
+      <div class="process-grid">
+
+        <div>
+
+          <strong>01</strong>
+
+          <h3>Share your requirement</h3>
+
+          <p>
+            Tell us about the leaflet, quantity, fold type and timeline.
+          </p>
+
+        </div>
+
+
+        <div>
+
+          <strong>02</strong>
+
+          <h3>Confirm the details</h3>
+
+          <p>
+            We align on the right print format for your packaging needs.
+          </p>
+
+        </div>
+
+
+        <div>
+
+          <strong>03</strong>
+
+          <h3>Move to production</h3>
+
+          <p>
+            Your leaflet requirement moves forward with focused attention.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+
+      <div class="contact-intro">
+
+        <p class="eyebrow">START A CONVERSATION</p>
+
+        <h2>
+          Let’s make your next leaflet run simpler.
+        </h2>
+
+        <p>
+          Share the basics below and MedPack Packaging Solutions can understand
+          your production requirement.
+        </p>
+
+      </div>
+
+
+      <form
+        method="post"
+        class="quote-form"
+        aria-label="Request a quote"
+      >
+
+        {% csrf_token %}
+
+        {% if submitted %}
+
+          <div
+            class="form-success"
+            role="status"
+            aria-live="polite"
+          >
+            Thank you. Your enquiry has been received successfully.
+          </div>
+
+        {% endif %}
+
+
+        <div class="form-grid">
+
+          <label>
+            Full name
+            {{ form.full_name }}
+            {{ form.full_name.errors }}
+          </label>
+
+
+          <label>
+            Company name
+            {{ form.company_name }}
+            {{ form.company_name.errors }}
+          </label>
+
+
+          <label>
+            Email address
+            {{ form.email }}
+            {{ form.email.errors }}
+          </label>
+
+
+          <label>
+            Phone number
+            {{ form.phone }}
+            {{ form.phone.errors }}
+          </label>
+
+        </div>
+
+
+        <label>
+          Your leaflet requirement
+          {{ form.requirements }}
+          {{ form.requirements.errors }}
+        </label>
+
+
+        <button type="submit" class="button button-primary">
+          Send enquiry <span>→</span>
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+
+  <!-- =================================================
+       FOOTER
+  ================================================== -->
+  <footer>
+
+    <a href="#home" class="brand">
+
+      <img
+        src="{% static 'images/medpack-logo.png' %}"
+        alt="MedPack Packaging Solutions logo"
+        class="brand-logo"
+      >
+
+      <span>
+        MEDPACK
+        <small>PACKAGING SOLUTIONS</small>
+      </span>
+
+    </a>
+
+    <p>
+      Pharmaceutical leaflet and packaging print solutions.
+    </p>
+
+    <p>
+      © {% now "Y" %} MedPack Packaging Solutions
+    </p>
+
+  </footer>
+
+
+  <!-- =================================================
+       JAVASCRIPT
+  ================================================== -->
+  <script src="{% static 'js/leaflet-showcase.js' %}" defer></script>
+  <script src="{% static 'js/intro-book.js' %}" defer></script>
+
+</body>
+</html>
